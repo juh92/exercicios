@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonte sem CSS</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+        body{
+            font-family: 'Work Sans', Arial, Helvetica, sans-serif;
+            font-size: 1em;
+            /* Medidas Absolutas
+        cm, mm, in (polegada), px (pixel), pt (ponto, é oq o word usa na fonte), pc (paica)
+
+        Medidas Relativas
+        em- relativa ao tamanho atual da fonte, ao m maiusculo,
+         ex- relativo a altura x de uma fonte, 
+         rem- tipo o em só que relativo a fonte que tá configurada no body
+         vw- viewport width (largura da tela) em %
+         vh- viewport heigth (altura da tela) 
+         % 
+
+         16 px geralmente=1em 
+        */
+            font-weight: normal;
+        
+            /* lighter normal bold bolder */
+        }
+        h1{
+            /*shorthand font
+            Ordem: font style-> font weight-> font size-> font family
+
+            font-family:'Work Sans', Arial, Helvetica, sans-serif;
+            font-weight: bolder;
+            font-size: 3em;
+            font-style: italic;*/
+            font: italic bolder 3em 'Work Sans', sans-serif;
+            text-decoration: underline;
+        }
+        h2{
+            font: bold 2em 'Work Sans';
+        }
+    
+        
+
+    </style>
+</head>
+<body>
+    <h1>Trabalhando com fontes</h1>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsa, earum cupiditate? Perspiciatis tenetur delectus a consectetur dicta blanditiis architecto quas numquam sed sit ea voluptatum assumenda dolores, similique molestiae incidunt. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos, dolorem quod commodi odit minima quis veniam ad ducimus illum velit accusamus? Exercitationem ad voluptatem consectetur odio repellat earum maxime officia?</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officia repellat dolorem, reprehenderit amet odio mollitia numquam modi? Unde ipsum quasi dolorum culpa temporibus illum dolores. Dolore doloremque nesciunt vitae autem.  </p>
+    <h2>Subtítulo do exercício</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis, quam, eius voluptas dolores exercitationem magni tempore minima distinctio harum blanditiis eligendi vero, inventore sunt vitae odit. Deserunt laboriosam necessitatibus nostrum.</p>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Caixas</title>
+    <style>
+        h1{/* box- level*/
+            background-color: lightgrey;
+            height: 300px; 
+            width: 300px;   /* height e width é o size da caixa, não tem nas caixas inline*/ 
+
+            border: 10px solid darkslategray;
+
+           
+            padding: 10px 10px 10px 10px; 
+            /*Como é tudo o mesmo valor, poderia colocar apenas: padding: 10px
+            Se colocar duas medidas. Ex: padding: 10px 20px, automaticamente ele entende que vai ser: 
+            10px de top, 20px de right, 10 px de bottom e 20 px de left
+            */
+
+            margin: 20px auto 40px auto;
+
+            
+            outline: 5px dashed salmon;
+        }
+        a{/* inline- level*/
+            border-width: 10px;
+            border-style:solid;
+            border-color: red;
+             padding-top: 10px;
+            padding-right: 10px;
+            padding-bottom: 10px;
+            padding-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de caixa box-level</h1>
+    <p>Parágrafos também são exemplos de box- level, mas os <a href="#"> links são exemplos de caixas inline- level</a>. Vamos ver como tudo isso funciona na prática </p>
+</body>
+</html>

@@ -1,0 +1,25 @@
+@charset "UTF-8";
+/* 
+Em HTML é id= em CSS é #
+Em HTML é class= em CSS é . 
+W3C regra: em um mesmo documento HTML só pode ter um id, e pode ter vários elementos com a mesma classe 
+Nomeie de acordo com a função, não a forma. Ex: class= verde (errado)
+*/
+body{
+    background-color:rgba(255, 127, 80, 0.342);
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    color:rgb(92, 138, 138);
+}
+#principal{text-align: center;
+background-color: rgb(92, 138, 138);
+color: white;}
+h2{
+    color:rgb(5, 46, 46);
+}
+.basico{color: rgb(40, 60, 60);
+font-weight: bold;}
+.intermediario{ color:  rgb(112, 111, 61);}
+.avancado{ color:  rgb(171, 59, 59);}
+.destaque {background-color:beige;}
